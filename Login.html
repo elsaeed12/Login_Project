@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <title>Login</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+    *{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+      font-family: "Cairo", sans-serif;
+    }
+    body{
+      height: 100%;
+      background-color: black;
+      font-family: "Cairo", sans-serif;
+    }
+    html{
+      height: 100%;
+    }
+    header{
+      background-color: peru;
+      color: white;
+      height: 4rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 5px 15px;
+      border-bottom: 2px solid white;
+    }
+    .left-head{
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 25px;
+      gap: 7px;
+      cursor: pointer;
+    }
+    .left-head i{
+      position: absolute;
+      margin-right: 6rem;
+      margin-top: 5px;
+      font-size: 20px;
+    }
+    .inp{
+      background-color: peru;
+      width: 9rem;
+      border: 2px solid white;
+      border-bottom: none;
+      border-right: none;
+      outline: none;
+    }
+    .inp::placeholder{
+      color: white;
+    }
+    .container{
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+    .container h2{
+      font-family: "Cairo", sans-serif;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+    button{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 25rem;
+      height: 40px;
+      padding: 4px 4rem;
+      border-radius: 7px;
+      background-color: black;
+      border: 1px solid white;
+      color: white;
+      transition: 0.7s;
+      margin: 10px 0;
+    }
+    button:hover{
+      background-color: peru;
+      color: white;
+    }
+    hr{
+      width: 23rem;
+      color: white;
+      border: 1px solid white;
+      margin-top: 10px;
+      margin-bottom: 20px;
+    }
+    label{
+      display: flex;
+      align-items: center;
+      justify-content: end;
+      color: white;
+      font-size: 15px;
+      margin-top: 30px;
+      margin-bottom: 7px;
+    }
+    input{
+      width: 25rem;
+      height: 40px;
+      text-align: right;
+      padding: 10px;
+      background-color: black;
+      border: 1px solid white;
+      border-radius: 7px;
+      color: white;
+    }
+    button.btn{
+      background-color: peru;
+    }
+    button.btn:hover{
+      color: black;
+      background-color: white;
+    }
+    h4{
+      margin-top: 10px;
+    }
+    h4 a{
+      color: peru;
+    }
+    h4 a:hover{
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="left-head">
+      <input class="inp" type="search" placeholder="...بحث">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+
+    <div class="right-head">
+      <h1>almentor</h1>
+    </div>
+  </header>
+
+  <section class="container">
+    <h2>مـرحـــبـا بــك فـــي الـمــنتــور</h2>
+    <button>
+      <i class="fa-brands fa-google"></i>
+      <h3>المتابعه بواسطه جوجل</h3>
+    </button>
+
+      <button>
+      <i class="fa-brands fa-facebook"></i>
+      <h3>المتابعه بواسطه فيس بوك</h3>
+    </button>
+
+    <button>
+      <i class="fa-solid fa-mobile-screen"></i>
+      <h3>المتابعه برقم الهاتف</h3>
+    </button>
+    <hr>
+    <form action="">
+      <label for="email">البريد الالكتروني / اسم المستخدم</label>
+      <input id="email" type="email" required placeholder="...اكتب بريدك الالكتروني">
+      <button class="btn">
+      <h3>المتابعه بالبريد الالكتروني</h3>
+    </form>
+    </button>
+
+    <h4>أنشئ حساب <a href="Signin.html">من هنا</a></h4>
+  </section>
+</body>
+</html>

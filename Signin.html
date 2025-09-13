@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>new account</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+      *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-family: "Cairo", sans-serif;
+      }
+      body{
+        height: 100%;
+        background-color: black;
+        font-family: "Cairo", sans-serif;
+      }
+      html{
+        height: 100%;
+      }
+      a{
+        color: white;
+      }
+      header{
+        background-color: peru;
+        color: white;
+        height: 4rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 5px 15px;
+        border-bottom: 2px solid white;
+      }
+      .left-head a{
+        display: inline-block;
+        color: white;
+        transition: 0.7s;
+      }
+      .left-head a:hover{
+        text-decoration: none;
+        transform: scale(1.1);
+      }
+      .container{
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+      }.container h1{
+        font-size: 2rem;
+      }
+      .container h4{
+        font-size: 1rem;
+        margin-bottom: 3rem;
+      }
+      h4{
+        color: peru;
+      }
+      form{
+        display: flex;
+        flex-direction: column;
+        text-align: right;
+        width: 25rem;
+      }
+      label{
+        margin-bottom: 7px;
+      }
+      input{
+        height: 40px;
+        text-align: right;
+        padding: 10px;
+        background-color: black;
+        border: 1px solid white;
+        border-radius: 7px;
+        color: white;
+        margin-bottom: 2rem;
+      }
+      input::placeholder{
+        text-align: right;
+        padding: 10px;
+      }
+      p{
+        text-align: center;
+        font-size: 1rem;
+        margin-bottom: 2rem;
+      }
+      p a{
+        color: peru;
+      }
+      button{
+        height: 3rem;
+        border-radius: 7px;
+        background-color: peru;
+        color: white;
+        font-size: 20px;
+        transition: 0.7s;
+        outline: none;
+      }
+      button:hover{
+        background-color: white;
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="left-head">
+        <a href="Login.html">تسجيل الدخول</a>
+      </div>
+      <div class="right-head">
+        <h1>almentor</h1>
+      </div>
+    </header>
+    <section class="container">
+      <h1>أنشئ حساب</h1>
+      <h4>سجل الان وابدأ رحله التعلم</h4>
+
+      <form action="">
+        <label for="name">الاسم</label>
+        <input
+          id="name"
+          type="text"
+          required
+          placeholder="...أدخل اسمك الكامل"
+        />
+
+        <label for="name">البريد الالكتروني</label>
+        <input
+          id="name"
+          type="email"
+          required
+          placeholder="...اكتب بريدك الالكتروني"
+        />
+
+        <label for="name">كلمه المرور</label>
+        <input
+          id="name"
+          type="password"
+          required
+          placeholder="...اكتب كلمه المرور"
+        />
+
+        <p>
+          عند التسجيل. أوافق علي <a href="">الشروط و الأحكام</a> و
+          <a href="">سياسه الخصوصيه</a> الخاصه بالمنتور
+        </p>
+
+        <button>انشاء حساب</button>
+      </form>
+    </section>
+  </body>
+</html>
